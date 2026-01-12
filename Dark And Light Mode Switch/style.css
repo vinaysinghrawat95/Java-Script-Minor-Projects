@@ -1,0 +1,58 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    text-align: center;
+}
+
+h1 {
+    margin-top: 40px;
+}
+
+.outerContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 90vh;
+}
+
+.container {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    height: 4.5rem;
+    width: 10rem;
+    border: 2px solid black;
+    border-radius: 40px;
+    cursor: pointer;
+    background-color: rgba(255, 255, 255, 0.774);
+    padding-left: 5px;
+}
+
+.slider {
+    height: 4rem;
+    width: 4rem;
+    border: 2px solid black;
+    border-radius: 50%;
+    background-color: rgb(0 0 0 / 82%);
+    transition: transform 1s ease;
+}
+
+.container.active .slider {
+    transform: translateX(88px);
+}
+
+.dark {
+    background-color: black;
+    color: white;
+}
+
+.white {
+    background-color: rgba(255, 255, 255, 0.774);
+}
+
+.lightBlue {
+    background-color: #1e4b5b;
+}
